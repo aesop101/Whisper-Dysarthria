@@ -1,0 +1,170 @@
+{
+  "F01": {
+    "speaker_id": "F01",
+    "n_samples": 36,
+    "total_ref_phonemes": 282,
+    "phoneme_error_rate": 48.94,
+    "substitutions": 95,
+    "deletions": 28,
+    "insertions": 15,
+    "class_error_rates": {
+      "fricative": 54.55,
+      "plosive": 38.18,
+      "vowel": 39.81,
+      "approximant": 44.44,
+      "glottal": 28.57,
+      "nasal": 45.45,
+      "affricate": 83.33
+    },
+    "top_substitutions": [
+      {
+        "ref": "AH",
+        "hyp": "M",
+        "count": 2
+      },
+      {
+        "ref": "F",
+        "hyp": "B",
+        "count": 2
+      },
+      {
+        "ref": "T",
+        "hyp": "S",
+        "count": 2
+      },
+      {
+        "ref": "R",
+        "hyp": "B",
+        "count": 2
+      },
+      {
+        "ref": "T",
+        "hyp": "K",
+        "count": 2
+      },
+      {
+        "ref": "S",
+        "hyp": "Z",
+        "count": 2
+      },
+      {
+        "ref": "D",
+        "hyp": "G",
+        "count": 2
+      },
+      {
+        "ref": "SH",
+        "hyp": "S",
+        "count": 2
+      },
+      {
+        "ref": "R",
+        "hyp": "EY",
+        "count": 2
+      },
+      {
+        "ref": "AH",
+        "hyp": "K",
+        "count": 1
+      },
+      {
+        "ref": "B",
+        "hyp": "OW",
+        "count": 1
+      },
+      {
+        "ref": "L",
+        "hyp": "OW",
+        "count": 1
+      },
+      {
+        "ref": "R",
+        "hyp": "AH",
+        "count": 1
+      },
+      {
+        "ref": "IY",
+        "hyp": "AY",
+        "count": 1
+      },
+      {
+        "ref": "S",
+        "hyp": "IH",
+        "count": 1
+      },
+      {
+        "ref": "AE",
+        "hyp": "NG",
+        "count": 1
+      },
+      {
+        "ref": "Z",
+        "hyp": "DH",
+        "count": 1
+      },
+      {
+        "ref": "S",
+        "hyp": "AE",
+        "count": 1
+      },
+      {
+        "ref": "W",
+        "hyp": "T",
+        "count": 1
+      },
+      {
+        "ref": "IH",
+        "hyp": "W",
+        "count": 1
+      }
+    ],
+    "voicing_error_rate": 2.22,
+    "patterns": [
+      "Fricative distortion \u2014 sibilants (S, Z, SH) and labiodentals (F, V) imprecise",
+      "Plosive imprecision \u2014 reduced stop closure, spirantization, or unreleased stops",
+      "Vowel distortion \u2014 centralization or neutralization of vowel contrasts",
+      "Nasal consonant impairment \u2014 hypernasality or denasalization",
+      "Approximant/liquid imprecision \u2014 /r/, /l/, /w/ errors suggest tongue tip weakness",
+      "Affricate simplification \u2014 CH/JH reduced to stop or fricative components"
+    ],
+    "severity": "moderate",
+    "per_sample_per": [
+      100.0,
+      50.0,
+      100.0,
+      42.86,
+      100.0,
+      25.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      0.0,
+      33.33,
+      0.0,
+      0.0,
+      100.0,
+      9.68,
+      33.33,
+      83.33,
+      36.36,
+      30.43,
+      0.0,
+      66.67,
+      80.0,
+      75.0,
+      100.0,
+      33.33,
+      33.33,
+      100.0,
+      100.0,
+      100.0,
+      0.0,
+      0.0,
+      100.0,
+      30.77,
+      50.0,
+      100.0
+    ]
+  }
+}

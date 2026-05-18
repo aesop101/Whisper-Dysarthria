@@ -1,0 +1,2 @@
+speaker,per,severity,substitutions,deletions,insertions,voicing_error_rate,n_samples,class_affricate,class_approximant,class_fricative,class_glottal,class_nasal,class_plosive,class_vowel,patterns
+M01,39.78,moderate,278,108,50,7.49,112,41.67,26.7,49.69,71.43,25.56,35.71,33.72,Fricative distortion — sibilants (S, Z, SH) and labiodentals (F, V) imprecise | Plosive imprecision — reduced stop closure, spirantization, or unreleased stops | Vowel distortion — centralization or neutralization of vowel contrasts
